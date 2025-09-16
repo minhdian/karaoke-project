@@ -1,0 +1,66 @@
+export const mockSongs = [
+  {
+    id: 1,
+    title: "Never Gonna Give You Up",
+    artist: "Rick Astley",
+    duration: "3:32",
+    youtubeId: "dQw4w9WgXcQ", // Video từ ví dụ của bạn
+    youtubeUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  },
+  {
+    id: 2,
+    title: "Chúng Ta Của Hiện Tại",
+    artist: "Sơn Tùng M-TP",
+    duration: "3:45",
+    youtubeId: "knW7-x7Y7RE", // Em của ngày hôm qua
+    youtubeUrl: "https://www.youtube.com/watch?v=knW7-x7Y7RE",
+  },
+  {
+    id: 3,
+    title: "Muộn Rồi Mà Sao Còn",
+    artist: "Sơn Tùng M-TP",
+    duration: "4:12",
+    youtubeId: "vjQ4zwdDzz0",
+    youtubeUrl: "https://www.youtube.com/watch?v=vjQ4zwdDzz0",
+  },
+  {
+    id: 4,
+    title: "Shape of You",
+    artist: "Ed Sheeran",
+    duration: "4:20",
+    youtubeId: "JGwWNGJdvx8",
+    youtubeUrl: "https://www.youtube.com/watch?v=JGwWNGJdvx8",
+  },
+  {
+    id: 5,
+    title: "Despacito",
+    artist: "Luis Fonsi",
+    duration: "4:41",
+    youtubeId: "kJQP7kiw5Fk",
+    youtubeUrl: "https://www.youtube.com/watch?v=kJQP7kiw5Fk",
+  },
+  {
+    id: 6,
+    title: "Gangnam Style",
+    artist: "PSY",
+    duration: "4:12",
+    youtubeId: "9bZkp7q19f0",
+    youtubeUrl: "https://www.youtube.com/watch?v=9bZkp7q19f0",
+  },
+  {
+    id: 7,
+    title: "See You Again",
+    artist: "Wiz Khalifa ft. Charlie Puth",
+    duration: "3:57",
+    youtubeId: "RgKAFK5djSk",
+    youtubeUrl: "https://www.youtube.com/watch?v=RgKAFK5djSk",
+  },
+  {
+    id: 8,
+    title: "Sugar",
+    artist: "Maroon 5",
+    duration: "3:55",
+    youtubeId: "09R8_2nJtjg",
+    youtubeUrl: "https://www.youtube.com/watch?v=09R8_2nJtjg",
+  },
+];
