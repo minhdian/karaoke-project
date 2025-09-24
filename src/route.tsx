@@ -8,7 +8,7 @@ import {
 import { ControlScreen } from "./pages/control-screen";
 import { MainScreen } from "./pages/main-screen";
 import { StudyScreen } from "./pages/study-screen";
-import { StudyScreenTest } from "./pages/study-screen-test";
+import StudyScreenTest from "./pages/study-screen-test";
 
 // Các component
 

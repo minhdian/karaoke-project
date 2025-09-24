@@ -1,0 +1,59 @@
+.container {
+  display: grid;
+  gap: 10px;
+}
+
+.item {
+  background: #4caf50;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  height: 80px;
+  border-radius: 6px;
+}
+
+/* Mặc định: 5 item trên 1 dòng */
+.container {
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-areas: "a b c d e";
+}
+
+/* Màn hình vừa (< 992px): 2 item trên, 3 item dưới */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+      "a b ."
+      "c d e";
+  }
+  .item:nth-child(1) {
+    grid-area: a;
+  }
+  .item:nth-child(2) {
+    grid-area: b;
+  }
+  .item:nth-child(3) {
+    grid-area: c;
+  }
+  .item:nth-child(4) {
+    grid-area: d;
+  }
+  .item:nth-child(5) {
+    grid-area: e;
+  }
+}
+
+/* Màn hình nhỏ (< 576px): xếp dọc */
+@media (max-width: 576px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "a"
+      "b"
+      "c"
+      "d"
+      "e";
+  }
+}
